@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Adaptive Cryptographic Protocol Selection Based on Network QoS
 
 ## Overview
@@ -25,3 +26,6 @@ This project demonstrates adaptive cryptographic protocol selection based on net
 ```bash
 pip install -r requirements.txt
 python app.py
+=======
+# Adaptive-Cryptographic-Protocol-Selection-Based-on-Network-QoS
+>>>>>>> 82415f71a8a946150fd2b55f66143dddc28786c5
